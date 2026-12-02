@@ -322,11 +322,11 @@ return this.best ?? grid;
 }
 }
 function tierCap(cells) {
-if (cells <= 1000) return 80000;
-if (cells <= 2600) return 300000;
-return 100000;
+if (cells <= 1000) return 60000;
+if (cells <= 2600) return 250000;
+return 60000;
 }
-const GLOBAL_CAP = 750000;
+const GLOBAL_CAP = 600000;
 const I = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const O = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const instances = [];
